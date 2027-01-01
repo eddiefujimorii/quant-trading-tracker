@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-31T19:49:00.999964+00:00",
+  "lastChecked": "2027-01-01T19:47:42.871259+00:00",
   "criteria": "Full-time, New Grad, Quant Trading, Class of 2027, NY or Chicago only",
   "firms": [
     {
@@ -63,7 +63,7 @@
       "type": "Prop Trading Firm",
       "tier": "S",
       "careersUrl": "https://www.janestreet.com/join-jane-street/",
-      "status": "closed"
+      "status": "open"
     },
     {
       "name": "Jump Trading",
@@ -315,7 +315,7 @@
       "type": "Prop Trading Firm / Market Maker",
       "tier": "A",
       "careersUrl": "https://www.virtu.com/careers/",
-      "status": "closed"
+      "status": "open"
     },
     {
       "name": "Walleye Capital",
